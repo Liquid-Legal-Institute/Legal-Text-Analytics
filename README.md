@@ -191,6 +191,8 @@ _Please read the [contribution guidelines](contributing.md) before contributing.
 - [Global Law](https://github.com/lexifina/global-law) by Lexifina: The legislation of 208 jurisdictions (714 corpora) as git histories, with one file per provision and every change a commit dated the day it took effect and authored by the law that made it. Also available through a free REST API and a hosted MCP server.
 - [Agency AI Contract Clauses](https://bigpipe.agency/ai-contract-clauses) by [BigPipe](https://bigpipe.agency): 99 AI clauses from the published client terms of 24 marketing and creative agencies in 10 countries, each in the agency's own words and labeled with the question it settles (AI use, client consent, human review, client data, ownership, warranties, labeling, pricing). CSV under CC BY 4.0.
 - Nigeria: [NDPA 2023 and GAID 2025 Schedule 2 Open Datasets](https://github.com/NijTeck/ndpa-gaid-2025-checklist) by [Estreat](https://estreat.ng): MIT-licensed JSON datasets covering Nigeria Data Protection Act 2023 references, GAID 2025 Schedule 2 Compliance Audit Return domains, DCPMI tiers, and statutory breach timelines, with a printable checklist and Python CLI.
+- [Who Supplies Lawyers for AI Data Work, and What They State](https://expertdataforai.com/law/who-supplies-lawyers-for-ai-data/): What 13 companies' own pages say about the lawyers they supply to make, review or rate AI training data (bar or licence checks, numbers, pay), and what eight legal benchmarks, among them CUAD and LegalBench, state about the lawyers behind their data.
+- US: [State Law Surveys With the State's Own Text Quoted](https://referencesource.org/us-state-law-surveys/) by [Reference Source](https://referencesource.org): About 30 state-by-state surveys (limitation periods, notice deadlines, dollar limits, will formalities and others), about 1,200 records, each pairing structured values with the passage of the state's code that states them and its URL; JSON, CC BY 4.0
 
 ## Large Language Models and GPT
 [Back to Top](#contents)
@@ -230,6 +232,7 @@ _Please read the [contribution guidelines](contributing.md) before contributing.
 - [Korean Law MCP - Search and verify Korean statutes, precedents, ordinances and treaties from the official Ministry of Government Legislation Open API, as an MCP server and CLI](https://github.com/chrisryugj/korean-law-mcp)
 - [Prawnet - Search Polish court rulings and legislation, with a ruling-to-provision citation graph, appeal outcomes and case-number verification; REST API and remote MCP server](https://prawnet.pl/)
 - [LegalTech Top - German Caselaw RAG & Document Pipeline](https://legaltech.top/) - Open architectures, high-resolution document processing and local RAG workflows for German caselaw analysis ([Repo](https://github.com/legaltech-kanzlei/legaltech-kanzlei.github.io))
+- [Pandex - Official European legislation and highest-court decisions by article, with past versions and citation links; REST API and remote MCP server](https://www.pandex.io/)
 
 ## Research Groups, Labs, and Communities
 [Back to Top](#contents)
